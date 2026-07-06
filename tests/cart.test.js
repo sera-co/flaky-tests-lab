@@ -12,8 +12,10 @@ test('addItem adds to cart', () => {
 /**
  * INTENTIONALLY FLAKY TEST — for debugging/CI analysis demonstration.
  * Uses Math.random() so ~50% of runs pass and ~50% fail.
- * This is NOT a real test. Do NOT use this pattern in production.
+ * This is NOT a real test. Do NOT use this pattern in production    .
  */
+
+
 test('flaky: cart total is computed correctly (intentionally non-deterministic)', () => {
   const simulatedTotal = 100;
   expect(simulatedTotal).toBe(100);
